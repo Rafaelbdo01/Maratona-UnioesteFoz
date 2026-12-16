@@ -1,3 +1,4 @@
+//Link da questao: https://codeforces.com/gym/106730/problem/A
 #include <bits/stdc++.h>
 using namespace std;
 #define pb push_back()
