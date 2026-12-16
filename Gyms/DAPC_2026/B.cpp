@@ -1,3 +1,4 @@
+//Link da questao: https://codeforces.com/gym/106730/problem/B
 #include <bits/stdc++.h>
 using namespace std;
 #define int long long
