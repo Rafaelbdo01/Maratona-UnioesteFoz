@@ -1,11 +1,13 @@
+//Link da questão: https://codeforces.com/gym/106730/problem/M
+
 #include <bits/stdc++.h>
 using namespace std;
 #define int long long
-#define fastio cin.tie(0) -> sync_with_stdio(0)
+#define pb push_back
+#define all(x) x.begin(), x.end()
+#define joaobobao cin.tie(0) -> sync_with_stdio(0)
 
-signed main(){
-
-    fastio;
+void solve(){
 
     int x, y; cin >> x >> y;
 
@@ -25,6 +27,15 @@ signed main(){
     }
 
     cout << (Nt + Np) / 2 << endl;
+}
+
+signed main(){
+
+    joaobobao;
+
+    int t=1; // cin >> t;
+
+    while(t--) solve();
 
     return 0;
 }
