@@ -11,21 +11,18 @@ Repositório destinado ao armazenamento das minhas soluções de problemas da pr
 
 ## Estrutura
 
-### Codeforces
+### CodeForces_Contest
 
-Problemas resolvidos do Problemset e contests realizados.
+Questões do contest resolvidos, seja ela em tempo real, durante o contest, ou em forma de upsolving, pós-contest.
 
-### AtCoder
+### Gyms
 
-Contests realizados.
+Aqui guardarei os contests em equipe que eu e meu time fazemos. Importante considerar que os upsolvings também se encontrarão aqui.
 
-### USACO
+### Problems
 
 Problemas organizados principalmente pelas técnicas utilizadas na solução.
-
-### CSES
-
-Problemas organizados de acordo com as categorias da plataforma.
+Serão armazenados aqui questões de quaisquer plataformas.
 
 ## Disclaimer
 Tenha em mente que dentro da pasta de um contest terá, tanto as questões que resolvi em tempo real,
