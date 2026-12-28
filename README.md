@@ -1,24 +1,33 @@
 # Maratona UNIOESTE Foz<!-- AUTO-INDEX:START -->
-## Índice por Tópico (45 questões)
+## Índice por Tópico (58 questões)
 
-[Sem Tag (45)](#sem-tag)
+[Sem Tag (58)](#sem-tag)
 
 ### Sem Tag
 | Questão | Origem | Rating | Arquivo |
 | :--- | :--- | :---: | :--- |
-| A | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1119_Div3/A.cpp`](CodeForces_Contest/Round_1119_Div3/A.cpp) |
+| A | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1142_Div3/A.cpp`](CodeForces_Contest/Round_1142_Div3/A.cpp) |
 | A | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1140_Div3/A.cpp`](CodeForces_Contest/Round_1140_Div3/A.cpp) |
+| A | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1119_Div3/A.cpp`](CodeForces_Contest/Round_1119_Div3/A.cpp) |
 | A | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1119_Div3/Round_1140_Div3/A.cpp`](CodeForces_Contest/Round_1119_Div3/Round_1140_Div3/A.cpp) |
-| B | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1119_Div3/B.cpp`](CodeForces_Contest/Round_1119_Div3/B.cpp) |
 | B | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1140_Div3/B.cpp`](CodeForces_Contest/Round_1140_Div3/B.cpp) |
-| C | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1119_Div3/C.cpp`](CodeForces_Contest/Round_1119_Div3/C.cpp) |
+| B | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1119_Div3/B.cpp`](CodeForces_Contest/Round_1119_Div3/B.cpp) |
 | C | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1140_Div3/C.cpp`](CodeForces_Contest/Round_1140_Div3/C.cpp) |
+| C | `CodeForces_Contest` | — | [`CodeForces_Contest/Round_1119_Div3/C.cpp`](CodeForces_Contest/Round_1119_Div3/C.cpp) |
 | A | `Gyms` | — | [`Gyms/LatinoWare_2026/A.cpp`](Gyms/LatinoWare_2026/A.cpp) |
+| A | `Gyms` | — | [`Gyms/DAPC_2026/A.cpp`](Gyms/DAPC_2026/A.cpp) |
 | B | `Gyms` | — | [`Gyms/LatinoWare_2026/B.cpp`](Gyms/LatinoWare_2026/B.cpp) |
+| B | `Gyms` | — | [`Gyms/DAPC_2026/B.cpp`](Gyms/DAPC_2026/B.cpp) |
 | D | `Gyms` | — | [`Gyms/LatinoWare_2026/D.cpp`](Gyms/LatinoWare_2026/D.cpp) |
+| E | `Gyms` | — | [`Gyms/DAPC_2026/E.cpp`](Gyms/DAPC_2026/E.cpp) |
+| F | `Gyms` | — | [`Gyms/DAPC_2026/F.cpp`](Gyms/DAPC_2026/F.cpp) |
 | G | `Gyms` | — | [`Gyms/LatinoWare_2026/G.cpp`](Gyms/LatinoWare_2026/G.cpp) |
 | H | `Gyms` | — | [`Gyms/LatinoWare_2026/H.cpp`](Gyms/LatinoWare_2026/H.cpp) |
 | I | `Gyms` | — | [`Gyms/LatinoWare_2026/I.cpp`](Gyms/LatinoWare_2026/I.cpp) |
+| I | `Gyms` | — | [`Gyms/DAPC_2026/I.cpp`](Gyms/DAPC_2026/I.cpp) |
+| J | `Gyms` | — | [`Gyms/DAPC_2026/J.cpp`](Gyms/DAPC_2026/J.cpp) |
+| K | `Gyms` | — | [`Gyms/DAPC_2026/K.cpp`](Gyms/DAPC_2026/K.cpp) |
+| M | `Gyms` | — | [`Gyms/DAPC_2026/M.cpp`](Gyms/DAPC_2026/M.cpp) |
 | AngryCowsSilver | `Problems` | — | [`Problems/BinarySearch/AngryCowsSilver.cpp`](Problems/BinarySearch/AngryCowsSilver.cpp) |
 | ArrayDivision | `Problems` | — | [`Problems/BinarySearch/ArrayDivision.cpp`](Problems/BinarySearch/ArrayDivision.cpp) |
 | BirthdayParty | `Problems` | — | [`Problems/Grafos/BirthdayParty.cpp`](Problems/Grafos/BirthdayParty.cpp) |
@@ -27,6 +36,7 @@
 | Censoring | `Problems` | — | [`Problems/Simulacao/Censoring.cpp`](Problems/Simulacao/Censoring.cpp) |
 | CircularBarn | `Problems` | — | [`Problems/Simulacao/CircularBarn.cpp`](Problems/Simulacao/CircularBarn.cpp) |
 | CountingLiars | `Problems` | — | [`Problems/BruteForce/CountingLiars.cpp`](Problems/BruteForce/CountingLiars.cpp) |
+| CoverInWater | `Problems` | — | [`Problems/Miscellaneous/CoverInWater.cpp`](Problems/Miscellaneous/CoverInWater.cpp) |
 | CowEvolution | `Problems` | — | [`Problems/Grafos/CowEvolution.cpp`](Problems/Grafos/CowEvolution.cpp) |
 | CowsGymnastics | `Problems` | — | [`Problems/BruteForce/CowsGymnastics.cpp`](Problems/BruteForce/CowsGymnastics.cpp) |
 | DaisyChains | `Problems` | — | [`Problems/BruteForce/DaisyChains.cpp`](Problems/BruteForce/DaisyChains.cpp) |
@@ -44,6 +54,9 @@
 | MilkPails | `Problems` | — | [`Problems/BruteForce/MilkPails.cpp`](Problems/BruteForce/MilkPails.cpp) |
 | Moocast | `Problems` | — | [`Problems/Grafos/Moocast.cpp`](Problems/Grafos/Moocast.cpp) |
 | MooCastHard | `Problems` | — | [`Problems/Grafos/MooCastHard.cpp`](Problems/Grafos/MooCastHard.cpp) |
+| NumericStringTemplate | `Problems` | — | [`Problems/Miscellaneous/NumericStringTemplate.cpp`](Problems/Miscellaneous/NumericStringTemplate.cpp) |
+| PermutationPrinting | `Problems` | — | [`Problems/Miscellaneous/PermutationPrinting.cpp`](Problems/Miscellaneous/PermutationPrinting.cpp) |
+| PreparingForTheExam | `Problems` | — | [`Problems/Miscellaneous/PreparingForTheExam.cpp`](Problems/Miscellaneous/PreparingForTheExam.cpp) |
 | Rank | `Problems` | — | [`Problems/Grafos/Rank.cpp`](Problems/Grafos/Rank.cpp) |
 | SleepingInClass | `Problems` | — | [`Problems/BruteForce/SleepingInClass.cpp`](Problems/BruteForce/SleepingInClass.cpp) |
 | StuckInaRut | `Problems` | — | [`Problems/Simulacao/StuckInaRut.cpp`](Problems/Simulacao/StuckInaRut.cpp) |
