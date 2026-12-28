@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "PROBLEMS.md"
+      - "TABELA_PROBLEMAS.md"
       - "scripts/update_index.py"
       - ".github/workflows/update-index.yml"
   workflow_dispatch:

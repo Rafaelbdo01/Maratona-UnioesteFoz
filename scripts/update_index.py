@@ -4,7 +4,7 @@ from urllib.parse import quote
 import re
 
 ROOT = Path(".")
-PROBLEMS_PATH = ROOT / "PROBLEMS.md"
+PROBLEMS_PATH = ROOT / "TABELA_PROBLEMAS.md"
 README_PATH = ROOT / "README.md"
 START_MARKER = "<!-- AUTO-INDEX:START -->"
 END_MARKER = "<!-- AUTO-INDEX:END -->"
@@ -105,7 +105,7 @@ def build_index(problems: list[dict]) -> str:
         tags_sorted.append("sem tag")
 
     if not tags_sorted:
-        lines.append("_Nenhum problema registrado em `PROBLEMS.md` ainda._")
+        lines.append("_Nenhum problema registrado em `TABELA_PROBLEMAS.md` ainda._")
         lines.append(END_MARKER)
         return "\n".join(lines)
 
@@ -155,7 +155,7 @@ def update_readme(index_md: str) -> None:
 def main() -> None:
     problems = parse_problems()
     update_readme(build_index(problems))
-    print(f"README atualizado com {len(problems)} questões do PROBLEMS.md.")
+    print(f"README atualizado com {len(problems)} questões do TABELA_PROBLEMAS.md.")
 
 
 if __name__ == "__main__":
