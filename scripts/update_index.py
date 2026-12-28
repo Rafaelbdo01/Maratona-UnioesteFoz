@@ -4,17 +4,14 @@ from urllib.parse import quote
 import re
 
 ROOT = Path(".")
+PROBLEMS_PATH = ROOT / "PROBLEMS.md"
 README_PATH = ROOT / "README.md"
 START_MARKER = "<!-- AUTO-INDEX:START -->"
 END_MARKER = "<!-- AUTO-INDEX:END -->"
 
-IGNORE_DIRS = {".git", ".github", "scripts", ".vscode"}
 ACRONYMS = {"dp", "dfs", "bfs", "dsu", "bit", "lca", "fft", "gcd", "lcm", "mst", "scc", "kmp"}
-
-HEADER_RE = re.compile(
-    r"^\s*//\s*(title|titulo|link|tags?|rating)\s*:\s*(.+?)\s*$",
-    re.IGNORECASE,
-)
+MD_LINK_RE = re.compile(r"\[([^\]]+)\]\(([^)]+)\)")
+EMPTY_VALUES = {"", "-", "—", "–"}
 
 
 def format_tag(tag: str) -> str:
@@ -23,42 +20,69 @@ def format_tag(tag: str) -> str:
     return tag.replace("-", " ").title()
 
 
-def parse_cpp(path: Path) -> dict:
-    meta = {
-        "title": path.stem,
-        "link": "",
-        "rating": "",
-        "tags": [],
-        "origin": path.parts[0] if len(path.parts) > 1 else "geral",
-        "rel_path": path.as_posix(),
-    }
+def parse_tags(raw: str) -> list[str]:
+    backticked = re.findall(r"`([^`]+)`", raw)
+    if backticked:
+        tags = [t.strip().strip(",").lower() for t in backticked if t.strip().strip(",")]
+    else:
+        tags = [t.strip().lower() for t in raw.split(",") if t.strip() and t.strip() not in EMPTY_VALUES]
+    return sorted(set(tags))
 
-    with path.open("r", encoding="utf-8", errors="ignore") as f:
-        for _ in range(20):
-            line = f.readline()
-            if not line:
-                break
-            match = HEADER_RE.match(line)
-            if not match:
-                continue
-            key, val = match.group(1).lower(), match.group(2).strip()
-            if key in {"title", "titulo"}:
-                meta["title"] = val
-            elif key == "link":
-                meta["link"] = val
-            elif key == "rating":
-                meta["rating"] = val
-            elif key in {"tag", "tags"}:
-                tags = [t.strip().lower() for t in val.split(",") if t.strip()]
-                meta["tags"].extend(tags)
 
-    meta["tags"] = sorted(set(meta["tags"]))
-    return meta
+def parse_problems() -> list[dict]:
+    if not PROBLEMS_PATH.exists():
+        return []
+
+    problems = []
+    for line in PROBLEMS_PATH.read_text(encoding="utf-8").splitlines():
+        s = line.strip()
+        if not s.startswith("|") or not s.endswith("|"):
+            continue
+
+        cols = [c.strip() for c in s[1:-1].split("|")]
+        if len(cols) < 4:
+            continue
+
+        # Ignora cabeçalho e separador (| :--- | ...)
+        if cols[0].lower() in {"questão", "questao", "nome", "problema"}:
+            continue
+        if all(set(c.replace(":", "").replace("-", "").strip()) == set() for c in cols):
+            continue
+
+        raw_question, platform, rating, raw_tags = cols[0], cols[1], cols[2], cols[3]
+        raw_solution = cols[4] if len(cols) >= 5 else ""
+
+        q_match = MD_LINK_RE.search(raw_question)
+        if q_match:
+            title, link = q_match.group(1).strip(), q_match.group(2).strip()
+        else:
+            title, link = raw_question, ""
+
+        s_match = MD_LINK_RE.search(raw_solution)
+        if s_match:
+            solution_path = s_match.group(2).strip()
+        else:
+            cleaned = raw_solution.strip("`").strip()
+            solution_path = "" if cleaned in EMPTY_VALUES else cleaned
+
+        rating_clean = "" if rating in EMPTY_VALUES else rating
+        platform_clean = "—" if platform in EMPTY_VALUES else platform
+
+        problems.append({
+            "title": title,
+            "link": link,
+            "platform": platform_clean,
+            "rating": rating_clean,
+            "tags": parse_tags(raw_tags),
+            "solution": solution_path,
+        })
+
+    return problems
 
 
 def sort_key(item: dict):
     rating_num = int(item["rating"]) if item["rating"].isdigit() else 99999
-    return (rating_num, item["origin"].lower(), item["title"].lower())
+    return (rating_num, item["platform"].lower(), item["title"].lower())
 
 
 def build_index(problems: list[dict]) -> str:
@@ -81,30 +105,29 @@ def build_index(problems: list[dict]) -> str:
         tags_sorted.append("sem tag")
 
     if not tags_sorted:
-        lines.append("_Nenhum arquivo `.cpp` encontrado ainda._")
+        lines.append("_Nenhum problema registrado em `PROBLEMS.md` ainda._")
         lines.append(END_MARKER)
         return "\n".join(lines)
 
-    # Sumário rápido com links para cada seção
-    nav = []
-    for tag in tags_sorted:
-        anchor = tag.replace(" ", "-")
-        nav.append(f"[{format_tag(tag)} ({len(by_tag[tag])})](#{anchor})")
+    nav = [f"[{format_tag(t)} ({len(by_tag[t])})](#{t.replace(' ', '-')})" for t in tags_sorted]
     lines.append(" · ".join(nav))
     lines.append("")
 
     for tag in tags_sorted:
         lines.append(f"### {format_tag(tag)}")
-        lines.append("| Questão | Origem | Rating | Arquivo |")
-        lines.append("| :--- | :--- | :---: | :--- |")
+        lines.append("| Questão | Plataforma | Rating | Solução |")
+        lines.append("| :--- | :---: | :---: | :---: |")
 
         for p in sorted(by_tag[tag], key=sort_key):
             safe_title = p["title"].replace("|", "\\|")
-            question_col = f"[{safe_title}]({p['link']})" if p["link"] else safe_title
-            rating_col = p["rating"] if p["rating"] else "—"
-            encoded_path = quote(p["rel_path"], safe="/")
-            file_col = f"[`{p['rel_path']}`]({encoded_path})"
-            lines.append(f"| {question_col} | `{p['origin']}` | {rating_col} | {file_col} |")
+            q_col = f"[{safe_title}]({p['link']})" if p["link"] else safe_title
+            r_col = p["rating"] if p["rating"] else "—"
+            if p["solution"]:
+                sol_url = p["solution"] if p["solution"].startswith("http") else quote(p["solution"], safe="/")
+                sol_col = f"[`.cpp`]({sol_url})"
+            else:
+                sol_col = "—"
+            lines.append(f"| {q_col} | {p['platform']} | {r_col} | {sol_col} |")
 
         lines.append("")
 
@@ -130,13 +153,9 @@ def update_readme(index_md: str) -> None:
 
 
 def main() -> None:
-    cpp_files = [
-        p for p in ROOT.rglob("*.cpp")
-        if not any(part in IGNORE_DIRS for part in p.parts)
-    ]
-    problems = [parse_cpp(p) for p in cpp_files]
+    problems = parse_problems()
     update_readme(build_index(problems))
-    print(f"README atualizado com {len(problems)} arquivos .cpp.")
+    print(f"README atualizado com {len(problems)} questões do PROBLEMS.md.")
 
 
 if __name__ == "__main__":

@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "**/*.cpp"
+      - "PROBLEMS.md"
       - "scripts/update_index.py"
       - ".github/workflows/update-index.yml"
   workflow_dispatch:
