@@ -1,13 +1,11 @@
 from pathlib import Path
 from collections import defaultdict
-from urllib.parse import quote, unquote
+from urllib.parse import quote
 import re
 
 ROOT = Path(".")
 PROBLEMS_PATH = ROOT / "TABELA_PROBLEMAS.md"
 README_PATH = ROOT / "README.md"
-SCAN_DIRS = ["Contest", "Gyms", "Resolucoes"]
-
 START_MARKER = "<!-- AUTO-INDEX:START -->"
 END_MARKER = "<!-- AUTO-INDEX:END -->"
 
@@ -44,6 +42,8 @@ def parse_problems() -> list[dict]:
         cols = [c.strip() for c in s[1:-1].split("|")]
         if len(cols) < 4:
             continue
+
+        # Ignora cabeçalho e separador (| :--- | ...)
         if cols[0].lower() in {"questão", "questao", "nome", "problema"}:
             continue
         if all(set(c.replace(":", "").replace("-", "").strip()) == set() for c in cols):
@@ -65,77 +65,19 @@ def parse_problems() -> list[dict]:
             cleaned = raw_solution.strip("`").strip()
             solution_path = "" if cleaned in EMPTY_VALUES else cleaned
 
+        rating_clean = "" if rating in EMPTY_VALUES else rating
+        platform_clean = "—" if platform in EMPTY_VALUES else platform
+
         problems.append({
             "title": title,
             "link": link,
-            "platform": "—" if platform in EMPTY_VALUES else platform,
-            "rating": "" if rating in EMPTY_VALUES else rating,
+            "platform": platform_clean,
+            "rating": rating_clean,
             "tags": parse_tags(raw_tags),
             "solution": solution_path,
         })
 
     return problems
-
-
-def infer_title_and_platform(path: Path) -> tuple[str, str]:
-    rel = path.as_posix()
-    rel_lower = rel.lower()
-
-    if len(path.parts) >= 3:
-        parent = path.parts[-2].replace("_", " ")
-        title = f"{parent} - {path.stem}"
-    else:
-        title = path.stem
-
-    platform = "Codeforces" if ("round_" in rel_lower or "div" in rel_lower) else "—"
-    return title, platform
-
-
-def sync_missing_cpp_files(problems: list[dict]) -> int:
-    existing_paths = {
-        unquote(p["solution"]).strip().lstrip("./").lower()
-        for p in problems
-        if p["solution"] and not p["solution"].startswith("http")
-    }
-
-    new_rows = []
-    for folder in SCAN_DIRS:
-        base = ROOT / folder
-        if not base.exists():
-            continue
-
-        for cpp in sorted(base.rglob("*.cpp")):
-            rel = cpp.as_posix()
-            if rel.lower() in existing_paths:
-                continue
-
-            title, platform = infer_title_and_platform(cpp)
-            encoded_rel = quote(rel, safe="/")
-            new_rows.append(f"| {title} | {platform} | — | — | [`.cpp`]({encoded_rel}) |")
-            problems.append({
-                "title": title,
-                "link": "",
-                "platform": platform,
-                "rating": "",
-                "tags": [],
-                "solution": rel,
-            })
-            existing_paths.add(rel.lower())
-
-    if not new_rows:
-        return 0
-
-    if PROBLEMS_PATH.exists():
-        content = PROBLEMS_PATH.read_text(encoding="utf-8").rstrip()
-    else:
-        content = (
-            "# Tabela de Problemas Resolvidos\n\n"
-            "| Questão | Plataforma | Rating | Tags | Solução |\n"
-            "| :--- | :---: | :---: | :--- | :---: |"
-        )
-
-    PROBLEMS_PATH.write_text(f"{content}\n" + "\n".join(new_rows) + "\n", encoding="utf-8")
-    return len(new_rows)
 
 
 def sort_key(item: dict):
@@ -212,9 +154,8 @@ def update_readme(index_md: str) -> None:
 
 def main() -> None:
     problems = parse_problems()
-    added = sync_missing_cpp_files(problems)
     update_readme(build_index(problems))
-    print(f"Adicionadas {added} novas questões. README atualizado com {len(problems)} questões.")
+    print(f"README atualizado com {len(problems)} questões do TABELA_PROBLEMAS.md.")
 
 
 if __name__ == "__main__":

@@ -38,25 +38,3 @@
 | Stuck in a Rut | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/StuckInaRut.cpp) |
 | Team Tic Tac Toe | USACO | Bronze | `simulation` `implementation` | [`.cpp`](Resolucoes/TeamTicTacJoe.cpp) |
 | The Bucket List | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/TheBucketList.cpp) |
-| Round 1119 Div3 - A | Codeforces | — | — | [`.cpp`](Contest/Round_1119_Div3/A.cpp) |
-| Round 1119 Div3 - B | Codeforces | — | — | [`.cpp`](Contest/Round_1119_Div3/B.cpp) |
-| Round 1119 Div3 - C | Codeforces | — | — | [`.cpp`](Contest/Round_1119_Div3/C.cpp) |
-| Round 1140 Div3 - A | Codeforces | — | — | [`.cpp`](Contest/Round_1119_Div3/Round_1140_Div3/A.cpp) |
-| Round 1140 Div3 - A | Codeforces | — | — | [`.cpp`](Contest/Round_1140_Div3/A.cpp) |
-| Round 1140 Div3 - B | Codeforces | — | — | [`.cpp`](Contest/Round_1140_Div3/B.cpp) |
-| Round 1140 Div3 - C | Codeforces | — | — | [`.cpp`](Contest/Round_1140_Div3/C.cpp) |
-| Round 1142 Div3 - A | Codeforces | — | — | [`.cpp`](Contest/Round_1142_Div3/A.cpp) |
-| DAPC 2026 - A | — | — | — | [`.cpp`](Gyms/DAPC_2026/A.cpp) |
-| DAPC 2026 - B | — | — | — | [`.cpp`](Gyms/DAPC_2026/B.cpp) |
-| DAPC 2026 - E | — | — | — | [`.cpp`](Gyms/DAPC_2026/E.cpp) |
-| DAPC 2026 - F | — | — | — | [`.cpp`](Gyms/DAPC_2026/F.cpp) |
-| DAPC 2026 - I | — | — | — | [`.cpp`](Gyms/DAPC_2026/I.cpp) |
-| DAPC 2026 - J | — | — | — | [`.cpp`](Gyms/DAPC_2026/J.cpp) |
-| DAPC 2026 - K | — | — | — | [`.cpp`](Gyms/DAPC_2026/K.cpp) |
-| DAPC 2026 - M | — | — | — | [`.cpp`](Gyms/DAPC_2026/M.cpp) |
-| LatinoWare 2026 - A | — | — | — | [`.cpp`](Gyms/LatinoWare_2026/A.cpp) |
-| LatinoWare 2026 - B | — | — | — | [`.cpp`](Gyms/LatinoWare_2026/B.cpp) |
-| LatinoWare 2026 - D | — | — | — | [`.cpp`](Gyms/LatinoWare_2026/D.cpp) |
-| LatinoWare 2026 - G | — | — | — | [`.cpp`](Gyms/LatinoWare_2026/G.cpp) |
-| LatinoWare 2026 - H | — | — | — | [`.cpp`](Gyms/LatinoWare_2026/H.cpp) |
-| LatinoWare 2026 - I | — | — | — | [`.cpp`](Gyms/LatinoWare_2026/I.cpp) |
