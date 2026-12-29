@@ -40,8 +40,7 @@
 <<<<<<< HEAD
 | [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/TheBucketList.cpp) |
 =======
-| [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/TheBucketList.cpp)
->>>>>>> 1f226d8 (Blabla)
+| [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/TheBucketList.cpp) |
 | [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | `sorting` `string` | [`.cpp`](Resolucoes/Bla.cpp) |
 | [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | `math` `number-theory` | [`.cpp`](Resolucoes/Arquivo.cpp) |
 | [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | `brute-force` `constructive` `math` `implementation` | [`.cpp`](Resolucoes/Arquivo.cpp) |
