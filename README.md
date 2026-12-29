@@ -1,7 +1,7 @@
 # Maratona UNIOESTE Foz<!-- AUTO-INDEX:START -->
-## Índice por Tópico (43 questões)
+## Índice por Tópico (42 questões)
 
-[Binary Search (4)](#binary-search) · [Brute Force (12)](#brute-force) · [Constructive (4)](#constructive) · [DFS (6)](#dfs) · [DSU (1)](#dsu) · [Graphs (10)](#graphs) · [Greedy (9)](#greedy) · [Implementation (12)](#implementation) · [Math (6)](#math) · [MST (1)](#mst) · [Number Theory (2)](#number-theory) · [Simulation (10)](#simulation) · [Sorting (5)](#sorting) · [Strings (7)](#strings) · [Trees (1)](#trees)
+[Binary Search (4)](#binary-search) · [Brute Force (12)](#brute-force) · [Constructive (4)](#constructive) · [DFS (6)](#dfs) · [DSU (1)](#dsu) · [Graphs (10)](#graphs) · [Greedy (9)](#greedy) · [Implementation (12)](#implementation) · [Math (6)](#math) · [MST (1)](#mst) · [Number Theory (2)](#number-theory) · [Simulation (9)](#simulation) · [Sorting (5)](#sorting) · [Strings (7)](#strings) · [Trees (1)](#trees)
 
 ### Binary Search
 | Questão | Plataforma | Rating | Solução |
@@ -14,7 +14,7 @@
 ### Brute Force
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
-| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Ladybug.cpp) |
 | [Kayaking](https://codeforces.com/problemset/problem/863/B) | Codeforces | 1200 | [`.cpp`](Resolucoes/Kayaking.cpp) |
 | [Circular Barn](https://usaco.org/index.php?page=viewproblem2&cpid=616) | USACO | Bronze | [`.cpp`](Resolucoes/CircularBarn.cpp) |
 | [Counting Liars](https://usaco.org/index.php?page=viewproblem2&cpid=1228) | USACO | Bronze | [`.cpp`](Resolucoes/CountingLiars.cpp) |
@@ -30,9 +30,9 @@
 ### Constructive
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
-| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/aGiftFromOrangutan.cpp) |
+| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/FindingShapesintheClouds.cpp) |
+| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Ladybug.cpp) |
 | [Permutation Printing](https://codeforces.com/problemset/problem/1930/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/PermutationPrinting.cpp) |
 
 ### DFS
@@ -67,10 +67,10 @@
 ### Greedy
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
-| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/aGiftFromOrangutan.cpp) |
 | [Cover in Water](https://codeforces.com/problemset/problem/1900/A) | Codeforces | 800 | [`.cpp`](Resolucoes/CoverInWater.cpp) |
-| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [Flip the Bit(Easy)](https://codeforces.com/problemset/problem/2217/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/FindingShapesintheClouds.cpp) |
+| [Flip the Bit(Easy)](https://codeforces.com/problemset/problem/2217/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/FliptheBit%28Easy) |
 | [Preparing for the Exam](https://codeforces.com/problemset/problem/2051/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/PreparingForTheExam.cpp) |
 | [Kayaking](https://codeforces.com/problemset/problem/863/B) | Codeforces | 1200 | [`.cpp`](Resolucoes/Kayaking.cpp) |
 | [Array Division](https://cses.fi/problemset/task/1085) | CSES | — | [`.cpp`](Resolucoes/ArrayDivision.cpp) |
@@ -81,8 +81,8 @@
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
 | [Cover in Water](https://codeforces.com/problemset/problem/1900/A) | Codeforces | 800 | [`.cpp`](Resolucoes/CoverInWater.cpp) |
-| [Flip the Bit(Easy)](https://codeforces.com/problemset/problem/2217/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Flip the Bit(Easy)](https://codeforces.com/problemset/problem/2217/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/FliptheBit%28Easy) |
+| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Ladybug.cpp) |
 | [Numeric String Template](https://codeforces.com/problemset/problem/2000/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/NumericStringTemplate.cpp) |
 | [Preparing for the Exam](https://codeforces.com/problemset/problem/2051/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/PreparingForTheExam.cpp) |
 | [Cow Evolution](https://usaco.org/index.php?page=viewproblem2&cpid=941) | USACO | Bronze | [`.cpp`](Resolucoes/CowEvolution.cpp) |
@@ -96,10 +96,10 @@
 ### Math
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
-| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/aGiftFromOrangutan.cpp) |
+| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/Ladybug.cpp) |
 | [Permutation Printing](https://codeforces.com/problemset/problem/1930/B) | Codeforces | 1000 | [`.cpp`](Resolucoes/PermutationPrinting.cpp) |
-| [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Springs.cpp) |
 | [Factory Machines](https://cses.fi/problemset/task/1620) | CSES | — | [`.cpp`](Resolucoes/FactoryMachines.cpp) |
 | [Sleeping in Class](https://usaco.org/index.php?page=viewproblem2&cpid=1203) | USACO | Bronze | [`.cpp`](Resolucoes/SleepingInClass.cpp) |
 
@@ -111,7 +111,7 @@
 ### Number Theory
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
-| [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Springs.cpp) |
 | [Sleeping in Class](https://usaco.org/index.php?page=viewproblem2&cpid=1203) | USACO | Bronze | [`.cpp`](Resolucoes/SleepingInClass.cpp) |
 
 ### Simulation
@@ -126,13 +126,12 @@
 | [Team Tic Tac Toe](https://usaco.org/index.php?page=viewproblem2&cpid=831) | USACO | Bronze | [`.cpp`](Resolucoes/TeamTicTacJoe.cpp) |
 | [The Bovine Shuffle](https://usaco.org/index.php?page=viewproblem2&cpid=760) | USACO | Bronze | [`.cpp`](Resolucoes/BovineShuffle.cpp) |
 | [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | [`.cpp`](Resolucoes/TheBucketList.cpp) |
-| [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | [`.cpp`](Resolucoes/TheBucketList.cpp) |
 
 ### Sorting
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
-| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Bla.cpp) |
+| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | [`.cpp`](Resolucoes/aGiftFromOrangutan.cpp) |
+| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Bigram.cpp) |
 | [Kayaking](https://codeforces.com/problemset/problem/863/B) | Codeforces | 1200 | [`.cpp`](Resolucoes/Kayaking.cpp) |
 | [Counting Liars](https://usaco.org/index.php?page=viewproblem2&cpid=1228) | USACO | Bronze | [`.cpp`](Resolucoes/CountingLiars.cpp) |
 | [Diamond Collector](https://usaco.org/index.php?page=viewproblem2&cpid=639) | USACO | Bronze | [`.cpp`](Resolucoes/DiamondCollector.cpp) |
@@ -140,9 +139,9 @@
 ### Strings
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
-| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Bla.cpp) |
+| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Bigram.cpp) |
 | [Cover in Water](https://codeforces.com/problemset/problem/1900/A) | Codeforces | 800 | [`.cpp`](Resolucoes/CoverInWater.cpp) |
-| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/FindingShapesintheClouds.cpp) |
 | [Numeric String Template](https://codeforces.com/problemset/problem/2000/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/NumericStringTemplate.cpp) |
 | [Block Game](https://usaco.org/index.php?page=viewproblem2&cpid=664) | USACO | Bronze | [`.cpp`](Resolucoes/BlockGame.cpp) |
 | [Censoring](https://usaco.org/index.php?page=viewproblem2&cpid=526) | USACO | Bronze | [`.cpp`](Resolucoes/Censoring.cpp) |
