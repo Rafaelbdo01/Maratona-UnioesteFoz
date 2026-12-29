@@ -1,7 +1,7 @@
 # Maratona UNIOESTE Foz<!-- AUTO-INDEX:START -->
 ## Índice por Tópico (43 questões)
 
-[Binary Search (4)](#binary-search) · [Brute Force (12)](#brute-force) · [Constructive (4)](#constructive) · [DFS (6)](#dfs) · [DSU (1)](#dsu) · [Graphs (10)](#graphs) · [Greedy (9)](#greedy) · [Implementation (12)](#implementation) · [Math (6)](#math) · [MST (1)](#mst) · [Number Theory (2)](#number-theory) · [Simulation (10)](#simulation) · [Sorting (5)](#sorting) · [String (2)](#string) · [Strings (5)](#strings) · [Trees (1)](#trees)
+[Binary Search (4)](#binary-search) · [Brute Force (12)](#brute-force) · [Constructive (4)](#constructive) · [DFS (6)](#dfs) · [DSU (1)](#dsu) · [Graphs (10)](#graphs) · [Greedy (9)](#greedy) · [Implementation (12)](#implementation) · [Math (6)](#math) · [MST (1)](#mst) · [Number Theory (2)](#number-theory) · [Simulation (10)](#simulation) · [Sorting (5)](#sorting) · [Strings (7)](#strings) · [Trees (1)](#trees)
 
 ### Binary Search
 | Questão | Plataforma | Rating | Solução |
@@ -137,16 +137,12 @@
 | [Counting Liars](https://usaco.org/index.php?page=viewproblem2&cpid=1228) | USACO | Bronze | [`.cpp`](Resolucoes/CountingLiars.cpp) |
 | [Diamond Collector](https://usaco.org/index.php?page=viewproblem2&cpid=639) | USACO | Bronze | [`.cpp`](Resolucoes/DiamondCollector.cpp) |
 
-### String
-| Questão | Plataforma | Rating | Solução |
-| :--- | :---: | :---: | :---: |
-| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Bla.cpp) |
-| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
-
 ### Strings
 | Questão | Plataforma | Rating | Solução |
 | :--- | :---: | :---: | :---: |
+| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | [`.cpp`](Resolucoes/Bla.cpp) |
 | [Cover in Water](https://codeforces.com/problemset/problem/1900/A) | Codeforces | 800 | [`.cpp`](Resolucoes/CoverInWater.cpp) |
+| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/Arquivo.cpp) |
 | [Numeric String Template](https://codeforces.com/problemset/problem/2000/C) | Codeforces | 1000 | [`.cpp`](Resolucoes/NumericStringTemplate.cpp) |
 | [Block Game](https://usaco.org/index.php?page=viewproblem2&cpid=664) | USACO | Bronze | [`.cpp`](Resolucoes/BlockGame.cpp) |
 | [Censoring](https://usaco.org/index.php?page=viewproblem2&cpid=526) | USACO | Bronze | [`.cpp`](Resolucoes/Censoring.cpp) |
