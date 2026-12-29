@@ -38,10 +38,9 @@
 | [Stuck in a Rut](https://usaco.org/index.php?page=viewproblem2&cpid=1061) | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/StuckInaRut.cpp) |
 | [Team Tic Tac Toe](https://usaco.org/index.php?page=viewproblem2&cpid=831) | USACO | Bronze | `simulation` `implementation` | [`.cpp`](Resolucoes/TeamTicTacJoe.cpp) |
 | [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/TheBucketList.cpp) |
-| [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | `simulation` | [`.cpp`](Resolucoes/TheBucketList.cpp) |
-| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | `sorting` `strings` | [`.cpp`](Resolucoes/Bla.cpp) |
-| [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | `math` `number-theory` | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | `brute-force` `constructive` `math` `implementation` | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | `greedy` `math` `constructive` `sorting` | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | `constructive` `strings` `greedy` | [`.cpp`](Resolucoes/Arquivo.cpp) |
-| [Flip the Bit(Easy)](https://codeforces.com/problemset/problem/2217/B) | Codeforces | 1000 | `greedy` `implementation` | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | `sorting` `strings` | [`.cpp`](Resolucoes/Bigram.cpp) |
+| [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | `math` `number-theory` | [`.cpp`](Resolucoes/Springs.cpp) |
+| [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | `brute-force` `constructive` `math` `implementation` | [`.cpp`](Resolucoes/Ladybug.cpp) |
+| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | `greedy` `math` `constructive` `sorting` | [`.cpp`](Resolucoes/aGiftFromOrangutan.cpp) |
+| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | `constructive` `strings` `greedy` | [`.cpp`](Resolucoes/FindingShapesintheClouds.cpp) |
+| [Flip the Bit(Easy)](https://codeforces.com/problemset/problem/2217/B) | Codeforces | 1000 | `greedy` `implementation` | [`.cpp`](Resolucoes/FliptheBit(Easy).cpp) |
