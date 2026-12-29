@@ -1,7 +1,7 @@
 # Maratona UNIOESTE Foz<!-- AUTO-INDEX:START -->
-## Índice por Tópico (42 questões)
+## Índice por Tópico (43 questões)
 
-[Binary Search (4)](#binary-search) · [Brute Force (12)](#brute-force) · [Constructive (4)](#constructive) · [DFS (6)](#dfs) · [DSU (1)](#dsu) · [Graphs (10)](#graphs) · [Greedy (9)](#greedy) · [Implementation (12)](#implementation) · [Math (6)](#math) · [MST (1)](#mst) · [Number Theory (2)](#number-theory) · [Simulation (9)](#simulation) · [Sorting (5)](#sorting) · [String (2)](#string) · [Strings (5)](#strings) · [Trees (1)](#trees)
+[Binary Search (4)](#binary-search) · [Brute Force (12)](#brute-force) · [Constructive (4)](#constructive) · [DFS (6)](#dfs) · [DSU (1)](#dsu) · [Graphs (10)](#graphs) · [Greedy (9)](#greedy) · [Implementation (12)](#implementation) · [Math (6)](#math) · [MST (1)](#mst) · [Number Theory (2)](#number-theory) · [Simulation (10)](#simulation) · [Sorting (5)](#sorting) · [String (2)](#string) · [Strings (5)](#strings) · [Trees (1)](#trees)
 
 ### Binary Search
 | Questão | Plataforma | Rating | Solução |
@@ -125,6 +125,7 @@
 | [Stuck in a Rut](https://usaco.org/index.php?page=viewproblem2&cpid=1061) | USACO | Bronze | [`.cpp`](Resolucoes/StuckInaRut.cpp) |
 | [Team Tic Tac Toe](https://usaco.org/index.php?page=viewproblem2&cpid=831) | USACO | Bronze | [`.cpp`](Resolucoes/TeamTicTacJoe.cpp) |
 | [The Bovine Shuffle](https://usaco.org/index.php?page=viewproblem2&cpid=760) | USACO | Bronze | [`.cpp`](Resolucoes/BovineShuffle.cpp) |
+| [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | [`.cpp`](Resolucoes/TheBucketList.cpp) |
 | [The Bucket List](https://usaco.org/index.php?page=viewproblem2&cpid=856) | USACO | Bronze | [`.cpp`](Resolucoes/TheBucketList.cpp) |
 
 ### Sorting
