@@ -45,3 +45,6 @@
 | [Bigram](https://codeforces.com/problemset/problem/2242/A) | Codeforces | 800 | `sorting` `string` | [`.cpp`](Resolucoes/Bla.cpp) |
 | [Springs](https://codeforces.com/problemset/problem/2204/C) | Codeforces | 1000 | `math` `number-theory` | [`.cpp`](Resolucoes/Arquivo.cpp) |
 | [LadyBug](https://codeforces.com/problemset/problem/2092/B) | Codeforces | 1000 | `brute-force` `constructive` `math` `implementation` | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [A Gift From Orangutan](https://codeforces.com/problemset/problem/2030/A) | Codeforces | 800 | `greedy` `math` `constructive` `sorting` | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Finding Shapes in the Clouds](https://codeforces.com/problemset/problem/2292/C) | Codeforces | 1000 | `constructive` `string` `greedy` | [`.cpp`](Resolucoes/Arquivo.cpp) |
+| [Flip the Bit(Easy)](https://codeforces.com/problemset/problem/2217/B) | Codeforces | 1000 | `greedy` `implementation` | [`.cpp`](Resolucoes/Arquivo.cpp) |
